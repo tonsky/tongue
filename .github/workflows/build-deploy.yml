@@ -33,7 +33,8 @@ jobs:
         uses: DeLaGuardo/setup-clojure@12.5
         with:
           cli: latest
-      
+          lein: latest
+
       - run: ./script/test_clj.sh
       - run: ./script/test_cljs.sh
 
