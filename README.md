@@ -27,7 +27,7 @@ As a result you have a library that handles exactly your case well with as much 
 Add to `project.clj`:
 
 ```clj
-[tongue "0.4.4"]
+[tongue "0.5.0"]
 ```
 
 In production:
@@ -329,6 +329,10 @@ Now you can put vectors in the dictionary and have values interpolated in them:
 ```
 
 ## Changes
+
+### 0.5.0 November 30, 2026
+
+- Removed `clojure-future-spec`, requires Clojure 1.9 or later #40
 
 ### 0.4.4 March 23, 2022
 
